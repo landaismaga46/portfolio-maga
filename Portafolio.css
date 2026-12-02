@@ -1,0 +1,199 @@
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            background-color: #fdf1e6;
+            color: #28190F;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        }
+
+        /* HEADER ET NAVIGATION */
+        header {
+            background-color: burlywood;
+            padding: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #28190F;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* CONTENU PRINCIPAL */
+        main {
+            max-width: 1100px;
+            width: 100%;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        /* PRESENTATION */
+        .box1 {
+            background-color: #28190F;
+            color: white;
+            width: 100%;
+            min-height: 350px;
+            padding: 40px;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .box1 img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+        }
+
+        /* GRILLE DES CARTES */
+        .contenaire {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* CARTES */
+        .box {
+            background-color: #fffaf4;
+            border: 1px solid #d5bda5;
+            padding: 40px;
+            border-radius: 10px;
+            width: 100%;
+            text-align: left;
+            line-height: 1.7;
+            margin: 30px;
+        }
+
+        .box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .box p {
+            margin-bottom: 15px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #c9ad91;
+            margin: 20px 0;
+        }
+
+        /* BOUTON CV */
+        .btn-cv {
+            border-radius: 8px;
+            color: white;
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #28190F;
+            text-decoration: none;
+        }
+
+        .btn-cv:hover {
+            background-color: #8b6545;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: burlywood;
+            padding: 25px;
+            margin-top: 30px;
+            line-height: 2;
+        }
+
+        footer a {
+            color: #28190F;
+        }
+@media (max-width: 768px) {
+
+    /* Menu : les liens passent sur plusieurs lignes */
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 15px;
+        padding: 10px;
+    }
+
+    /* Photo de présentation */
+    .box1 img {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* Cadres Compétences / Parcours / Diplômes : l'un sous l'autre */
+    .contenaire {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .box {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    /* Galerie : une seule colonne */
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+
+    /* Images toujours dans l'écran */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Titres un peu plus petits */
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.3rem; }
+
+    /* Bouton CV pleine largeur */
+    .btn-cv {
+        display: block;
+        text-align: center;
+    }
+
+    /* Le menu ne cache plus les titres */
+    html {
+        scroll-padding-top: 120px;
+    }
+}
+
+
+
+
